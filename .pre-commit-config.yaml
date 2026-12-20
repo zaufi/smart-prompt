@@ -47,7 +47,7 @@ repos:
 
   # NOTE For config options check this: https://editorconfig-checker.github.io
   - repo: https://github.com/editorconfig-checker/editorconfig-checker
-    rev: v3.9.0
+    rev: v4.1.0
     hooks:
       - id: editorconfig-checker
 
@@ -59,7 +59,7 @@ repos:
 
   # NOTE See BUG https://github.com/crate-ci/typos/issues/390
   - repo: https://github.com/adhtruong/mirrors-typos
-    rev: v1.48.0
+    rev: v1.53.0
     hooks:
       - id: typos
         # NOTE Override hook-provided args to prevent automatic
@@ -68,7 +68,7 @@ repos:
         stages: *all
 
   - repo: https://github.com/igorshubovych/markdownlint-cli
-    rev: v0.49.1
+    rev: v0.50.1
     hooks:
       - id: markdownlint
 
@@ -78,12 +78,12 @@ repos:
       - id: yamllint
 
   - repo: https://github.com/fsfe/reuse-tool
-    rev: v6.2.0
+    rev: v6.3.0
     hooks:
       - id: reuse
 
   - repo: https://github.com/koalaman/shellcheck-precommit
-    rev: v0.11.0
+    rev: v0.12.0
     hooks:
       - id: shellcheck
         args: [--shell=bash, --color=always]
